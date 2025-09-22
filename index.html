@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projeto Segunda Chance</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+      }
+
+      /* Menu */
+      header {
+        background: #2c3e50;
+        color: #fff;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 20px;
+      }
+      nav ul {
+        list-style: none;
+        display: flex;
+        margin: 0;
+        padding: 0;
+      }
+      nav ul li {
+        margin-left: 20px;
+      }
+      nav ul li a {
+        text-decoration: none;
+        color: #fff;
+        transition: 0.3s;
+      }
+      nav ul li a:hover {
+        color: #f39c12;
+      }
+
+      /* Banner */
+      .banner {
+        background: url('img/capa.png') no-repeat center center/cover;
+        height: 350px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-shadow: 2px 2px 4px #000;
+        font-size: 28px;
+        font-weight: bold;
+      }
+
+      /* Seção */
+      section {
+        padding: 40px 20px;
+        max-width: 1100px;
+        margin: auto;
+      }
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #2c3e50;
+      }
+
+      /* Galeria */
+      .galeria {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+      .pet {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        background: #fff;
+      }
+      .pet img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+      .pet h3 {
+        margin: 10px 0;
+        color: #333;
+      }
+      .pet p {
+        margin: 0 0 15px;
+        color: #666;
+      }
+
+      /* Rodapé */
+      footer {
+        background: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Menu -->
+    <header>
+      <h1>Projeto Segunda Chance</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#adocao">Adoção</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Banner -->
+    <div class="banner" id="home">
+      <p>Dê uma nova chance, adote um amigo!</p>
+    </div>
+
+    <!-- Sobre -->
+    <section id="sobre">
+      <h2>Sobre Nós</h2>
+      <p>
+        O
+        <strong>Projeto Segunda Chance</strong>
+        é uma iniciativa que resgata cães e gatos em situação de abandono, oferecendo cuidados, carinho e a oportunidade
+        de encontrar um novo lar. Nosso objetivo é conscientizar a sociedade sobre a importância da adoção responsável e
+        do respeito à vida animal.
+      </p>
+    </section>
+
+    <!-- Adoção -->
+    <section id="adocao">
+      <h2>Animais para Adoção</h2>
+      <div class="galeria">
+        <div class="pet">
+          <img src="img/dog0.png" alt="Cachorro 1" />
+          <h3>Rex</h3>
+          <p>Macho, 2 anos, dócil e brincalhão</p>
+        </div>
+        <div class="pet">
+          <img src="img/dog1.png" alt="Cachorro 2" />
+          <h3>Luna</h3>
+          <p>Fêmea, 1 ano, carinhosa e sociável</p>
+        </div>
+        <div class="pet">
+          <img src="img/dog2.png" alt="Cachorro 3" />
+          <h3>Mingau</h3>
+          <p>Macho, 3 anos, calmo e independente</p>
+        </div>
+        <div class="pet">
+          <img src="img/dog3.png" alt="Cachorro 4" />
+          <h3>Nina</h3>
+          <p>Fêmea, 6 meses, curiosa e brincalhona</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+      <h2>Entre em Contato</h2>
+      <p>
+        📍 Endereço: Rua das Flores, 123 - Rio de Janeiro, RJ
+        <br />
+        📞 Telefone: (21) 97821-9941
+        <br />
+        📧 E-mail: contato@projetosegundachance.org.br
+        <br />
+        💬 WhatsApp: (21) 97780-8888
+      </p>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+      <p>&copy; 2025 Projeto Segunda Chance - Todos os direitos reservados</p>
+    </footer>
+  </body>
+</html>
